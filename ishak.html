@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Table Form</title>
+</head>
+<body>
+
+    <h1>User Registration & Preferences</h1>
+
+    <form>
+
+        <table border="" cellpadding="10" cellspacing="2">
+            
+            <tr></tr>
+                <td><label for="fullName">Full Name:</label></td>
+                <td><input type="text" id="fullName" name="fullName" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email Address:</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="category">Product Category:</label></td>
+                <td>
+                    <select>
+                        <option value="" disabled selected>-- Select Category --</option>
+                        <option value="medicine">Medicine</option>
+                        <option value="drug">Drug</option>
+                        <option value="product">Product</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="language">Preferred Language:</label></td>
+                <td>
+                    <select name="prefLanguage" required>
+                        <option value="" disabled selected>-- Select Language --</option>
+                        <option value="en">English</option>
+                        <option value="ta">Tamil</option>
+                        <option value="hi">Hindi</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="quantity">Quantity Needed (0-100):</label></td>
+                <td><input type="number" id="quantity" name="quantity" min="0" max="100"></td>
+            </tr>
+            <!-- <tr>
+                <td colspan="2">
+                    <button type="submit">Submit Registration</button>
+                </td>
+            </tr> -->
+            <tr>
+                <td>
+                    <label for="contact_phone">Phone</label><br>
+                </td>
+                <td>
+                    <input type="radio" id="contact_phone" name="contact_method" value="phone">Yes
+                    <input type="radio" id="contact_phone" name="contact_method" value="phone">No
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <button type="submit">Submit Registration</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
